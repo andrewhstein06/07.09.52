@@ -1,0 +1,15 @@
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\obj\Debug\net6.0\07.09.52.csproj.AssemblyReference.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\obj\Debug\net6.0\07.09.52.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\obj\Debug\net6.0\07.09.52.AssemblyInfoInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\obj\Debug\net6.0\07.09.52.AssemblyInfo.cs
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\obj\Debug\net6.0\07.09.52.csproj.CoreCompileInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\bin\Debug\net6.0\07.09.52.exe
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\bin\Debug\net6.0\07.09.52.deps.json
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\bin\Debug\net6.0\07.09.52.runtimeconfig.json
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\bin\Debug\net6.0\07.09.52.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\bin\Debug\net6.0\07.09.52.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\obj\Debug\net6.0\07.09.52.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\obj\Debug\net6.0\refint\07.09.52.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\obj\Debug\net6.0\07.09.52.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\obj\Debug\net6.0\07.09.52.genruntimeconfig.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.52\07.09.52\obj\Debug\net6.0\ref\07.09.52.dll
